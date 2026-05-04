@@ -1,0 +1,34 @@
+body{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   background-color: black;
+   display: flex;
+   justify-content: center;
+   margin-top: 50px;
+   color: whitesmoke;
+}
+.container{
+    background-color:darkcyan;
+    padding: 15px;
+    width: 300px;
+    border-radius: 10px;
+
+}
+input{
+    padding: 8px;
+}
+button{
+    padding: 1px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.need{
+    padding: 0;
+    margin-right: 10px;
+}
+.head{
+    text-align:center ;
+    
+}
+.BTN{
+    margin: 8px;
+}
